@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Expense Splitter</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Expense Splitter</h1>
+
+<div class="section">
+  <h2>1. Add People</h2>
+  <input type="text" id="personName" placeholder="Name">
+  <button id="addPerson">Add Person</button>
+  <ul id="peopleList" class="person-list"></ul>
+</div>
+
+<div class="section">
+  <h2>2. Add Bills</h2>
+  <div>
+    Paid by: <select id="paidBy"></select><br>
+    Amount: <input type="number" id="amount" min="0" step="0.01" placeholder="0.00"><br>
+    Shared by:<br>
+    <div id="shareCheckboxes"></div>
+    <button id="addBill">Add Bill</button>
+  </div>
+  <ul id="billsList" class="bill-list"></ul>
+</div>
+
+<div class="section">
+  <button id="calculate">Calculate Who Owes Whom</button>
+  <div id="result" class="result" style="display:none;"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
